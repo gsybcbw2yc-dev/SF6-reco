@@ -1,19 +1,6 @@
 {
-  "last_success": "2026-11-28T16:30:42Z",
+  "last_success": "2026-11-28T17:00:51Z",
   "events": [
-    {
-      "at": "2026-11-24T12:00:47Z",
-      "run_id": "45389405394",
-      "result": "success",
-      "pages": 1,
-      "added": 0,
-      "duplicates": 20,
-      "invalid": 0,
-      "error": null,
-      "stop_reason": "known_page",
-      "source_total_pages": 10,
-      "finished_at": "2026-11-24T12:00:48Z"
-    },
     {
       "at": "2026-11-24T12:30:53Z",
       "run_id": "45394163569",
@@ -2598,10 +2585,23 @@
       "stop_reason": "known_page",
       "source_total_pages": 10,
       "finished_at": "2026-11-28T16:30:42Z"
+    },
+    {
+      "at": "2026-11-28T17:00:50Z",
+      "run_id": "46168160290",
+      "result": "success",
+      "pages": 1,
+      "added": 0,
+      "duplicates": 20,
+      "invalid": 0,
+      "error": null,
+      "stop_reason": "known_page",
+      "source_total_pages": 10,
+      "finished_at": "2026-11-28T17:00:51Z"
     }
   ],
   "last_error": null,
   "route": "mixed_battlelog",
   "source_total_pages": 10,
-  "last_attempt": "2026-11-28T16:30:40Z"
+  "last_attempt": "2026-11-28T17:00:50Z"
 }
