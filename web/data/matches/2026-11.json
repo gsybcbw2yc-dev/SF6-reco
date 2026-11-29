@@ -43001,7 +43001,11 @@
       "delta_basis": "unavailable_no_verified_post_match_rating",
       "fetched_at": "2026-11-27T23:30:38Z",
       "source": "buckler_battlelog",
-      "missing": []
+      "missing": [],
+      "rematch_edge": {
+        "previous": "1574d5b964fde99ee7bf0df3ca66c47bfd6c9af5a7ca45073f095fab1f46a3cf",
+        "same": false
+      }
     },
     {
       "key": "b2f6dfa6bafe9c0f15bf261b7fe5ecb5ca7f8f6679f0d3c652b6012839c21b70",
@@ -43253,6 +43257,34 @@
       "rematch_edge": {
         "previous": "88d148776e061909415928e0c39591890f2d64fb04df1d71fa2babb1916dc9ea",
         "same": true
+      }
+    },
+    {
+      "key": "353d024d03661529e9cec398ea85053ea5014f4ffc8fedfe9f452777ac380707",
+      "occurred_at": "2026-11-29T01:59:33Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "TERRY",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 1479,
+      "lp_before": 135234,
+      "opponent_mr_before": 1502,
+      "opponent_lp_before": 179719,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-11-29T02:00:46Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "2a62bf4c4f343d56e72a5349deda79618b8c6444bb30f2311f1d77d0ad4932b8",
+        "same": false
       }
     }
   ]
