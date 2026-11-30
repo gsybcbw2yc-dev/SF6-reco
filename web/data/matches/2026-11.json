@@ -50821,7 +50821,11 @@
       "delta_basis": "unavailable_no_verified_post_match_rating",
       "fetched_at": "2026-11-30T22:00:46Z",
       "source": "buckler_battlelog",
-      "missing": []
+      "missing": [],
+      "rematch_edge": {
+        "previous": "53e5011bdd0c5739dc5ec36ffe0d2a1355f8aba808f386ff78c2c5484de36978",
+        "same": true
+      }
     },
     {
       "key": "010e282480f30cc166b5bb2024b77edfef044578dc4c654a5d4245684d22cc67",
@@ -51073,6 +51077,118 @@
       "rematch_edge": {
         "previous": "cb026d554905b934582950c71a6eee531e6dd6b2851f933cfc81b47009489935",
         "same": true
+      }
+    },
+    {
+      "key": "1672017d97042ab73a98a930aa602d1a3d1a017df2e4d96437699bf5ace3cd7f",
+      "occurred_at": "2026-11-30T22:02:25Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "TERRY",
+      "opponent_character": "ELENA",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 0,
+      "lp_before": 24073,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 24428,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-11-30T22:30:53Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "984d85624af47250ea20096708d45d51011467d4725b03782ae23a8a3f0921c4",
+        "same": false
+      }
+    },
+    {
+      "key": "1d29cf0565b3eb398e6ae04c3b28b09244796b6e0efada0adb1012bde5985de2",
+      "occurred_at": "2026-11-30T22:04:20Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "TERRY",
+      "opponent_character": "ELENA",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 0,
+      "lp_before": 24033,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 24478,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-11-30T22:30:53Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "1672017d97042ab73a98a930aa602d1a3d1a017df2e4d96437699bf5ace3cd7f",
+        "same": true
+      }
+    },
+    {
+      "key": "4c0091c3bd89a63ad9c005606c37b7c1273acf528d7b13deb0e7d84c30b22107",
+      "occurred_at": "2026-11-30T22:07:14Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "TERRY",
+      "opponent_character": "ELENA",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 0,
+      "lp_before": 24092,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 24438,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-11-30T22:30:53Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "1d29cf0565b3eb398e6ae04c3b28b09244796b6e0efada0adb1012bde5985de2",
+        "same": true
+      }
+    },
+    {
+      "key": "ec89531844df2c67ff1b86cf5154d568d83f250e49f3c489286507b709f33de0",
+      "occurred_at": "2026-11-30T22:29:37Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "TERRY",
+      "opponent_character": "KEN",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 0,
+      "lp_before": 24052,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 24533,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-11-30T22:30:53Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "4c0091c3bd89a63ad9c005606c37b7c1273acf528d7b13deb0e7d84c30b22107",
+        "same": false
       }
     }
   ]
