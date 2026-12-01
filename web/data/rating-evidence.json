@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "stored_ranked_battlelog_pre_match",
-  "checked_at": "2026-12-01T13:01:08Z",
+  "checked_at": "2026-12-01T13:30:46Z",
   "timestamp_basis": "buckler_uploaded_at",
   "rating_basis": "pre_match_not_current_or_post_match",
   "events": [
@@ -19188,6 +19188,17 @@
       "lp": null,
       "source": "battlelog_pre_match",
       "rating_basis": "pre_match"
+    },
+    {
+      "key": "0b6087ca7a82c40be6869d4221bc8a1ea79c2385645e35ce3a37035758270717",
+      "character": "AKI",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T13:03:29Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": null,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
     }
   ],
   "characters": {
@@ -19227,7 +19238,7 @@
       "last_pre_match_lp": 18917
     },
     "AKI": {
-      "last_match_uploaded_at": "2026-12-01T12:59:30Z",
+      "last_match_uploaded_at": "2026-12-01T13:03:29Z",
       "last_pre_match_mr": 0,
       "last_pre_match_lp": null
     }

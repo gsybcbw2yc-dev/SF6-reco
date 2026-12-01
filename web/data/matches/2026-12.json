@@ -1122,6 +1122,36 @@
         "previous": "781283090dd37a83423f615afaa36883caab5ed3bfc6cf03e5a6bf1ffbe206e3",
         "same": false
       }
+    },
+    {
+      "key": "0b6087ca7a82c40be6869d4221bc8a1ea79c2385645e35ce3a37035758270717",
+      "occurred_at": "2026-12-01T13:03:29Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKI",
+      "opponent_character": "JURI",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": null,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 19238,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T13:30:40Z",
+      "source": "buckler_battlelog",
+      "missing": [
+        "own_lp_before"
+      ],
+      "rematch_edge": {
+        "previous": "b3ce390cb9cd087edcbd3650a19790be6d0582a211e47869b4695a218b016486",
+        "same": false
+      }
     }
   ]
 }
