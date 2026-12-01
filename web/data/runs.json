@@ -20379,6 +20379,21 @@
       "observations_added": 7,
       "changed_characters": [],
       "error": null
+    },
+    {
+      "started_at": "2026-12-01T13:00:59Z",
+      "finished_at": "2026-12-01T13:01:13Z",
+      "trigger": "external_dispatch",
+      "external_trigger_at": "2026-12-01T12:59:07Z",
+      "scheduled_for_estimate": null,
+      "estimated_delay_seconds": null,
+      "run_id": "46651890578",
+      "attempt": "1",
+      "result": "success",
+      "character_count": 8,
+      "observations_added": 8,
+      "changed_characters": [],
+      "error": null
     }
   ]
 }
