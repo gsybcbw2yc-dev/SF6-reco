@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-01T22:30:43Z",
+  "last_success": "2026-12-01T23:01:05Z",
   "last_error": null,
   "errors": [
     {
@@ -37,13 +37,12 @@
   ],
   "latest": [
     {
-      "character": "TERRY",
-      "mr": 1478,
-      "lp": 25000,
-      "phase": "14",
-      "phase_source": "play_page.play.current_season_id",
-      "rating_source": "play_character_league_infos",
-      "rating_view": "latest_default"
+      "character": "JP",
+      "mr": 0,
+      "lp": null,
+      "phase": "unknown",
+      "phase_source": null,
+      "rating_source": "favorite_banner_fallback"
     },
     {
       "character": "RYU",
@@ -57,7 +56,7 @@
     {
       "character": "LUKE",
       "mr": 0,
-      "lp": 18930,
+      "lp": 18850,
       "phase": "14",
       "phase_source": "play_page.play.current_season_id",
       "rating_source": "play_character_league_infos",
@@ -100,6 +99,15 @@
       "rating_view": "latest_default"
     },
     {
+      "character": "TERRY",
+      "mr": 1440,
+      "lp": 25000,
+      "phase": "14",
+      "phase_source": "play_page.play.current_season_id",
+      "rating_source": "play_character_league_infos",
+      "rating_view": "latest_default"
+    },
+    {
       "character": "MAI",
       "mr": 0,
       "lp": 18877,
@@ -109,16 +117,16 @@
       "rating_view": "latest_default"
     }
   ],
-  "last_attempt": "2026-12-01T22:30:37Z",
+  "last_attempt": "2026-12-01T23:00:59Z",
   "phase_diagnostic": {
     "candidate_paths": [],
-    "reason": null
+    "reason": "No verified explicit phase value in this profile response"
   },
   "auth_health": "ok",
-  "last_rating_change": "2026-12-01T22:30:43Z",
+  "last_rating_change": "2026-12-01T23:01:05Z",
   "act_current": {
     "number": 14,
-    "verified_at": "2026-12-01T22:30:43Z",
+    "verified_at": "2026-12-01T23:01:05Z",
     "source": "play_page.play.current_season_id"
   }
 }
