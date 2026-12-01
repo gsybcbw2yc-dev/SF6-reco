@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "stored_ranked_battlelog_pre_match",
-  "checked_at": "2026-12-01T00:30:48Z",
+  "checked_at": "2026-12-01T01:00:56Z",
   "timestamp_basis": "buckler_uploaded_at",
   "rating_basis": "pre_match_not_current_or_post_match",
   "events": [
@@ -18869,6 +18869,138 @@
       "lp": 24201,
       "source": "battlelog_pre_match",
       "rating_basis": "pre_match"
+    },
+    {
+      "key": "bff5534f40524ac1f5708567b12df632e95335991425cbbe82a19cee43435c92",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:32:53Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24161,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "5735db6c875322586796a206645ba7db64a98f6e1b241225117cd38730be8e84",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:35:27Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24219,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "d5fec8439f34eb0b81fada4f6367453dc60a5b793098bb0dbc7594314c58776f",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:38:11Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24179,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "2817538742165d41f6823aa7ef257df554d9ea72d71ab16d0560ab56908134e8",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:39:55Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24139,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "a2fb3f909fbb8b120ff20b60bd4957671092c070a58b5835571f3c5bbeedf169",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:43:00Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24194,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "9442a579bf9c8b61698631537a991d102a3c401ebccdee1b13884a4a144e9f46",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:45:39Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24249,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "060c1d6b4e5435f95008752526c85675e9100c773ac4f30bb0ca692d7af6114c",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:47:12Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24304,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "da942c4777f17c3dd400389d709f5013e106059d1b010531efc2b9b342440e79",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:49:51Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24359,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "f85df5d9754f2090b47450d2b031ed5a36f872bd00617cd0fbc052cb998c8611",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:53:29Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24319,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "3733171d06dddb7768f296a6d7a5ec377f87ed334eb80b02aa41decc97a53811",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:55:55Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24279,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "9375b2e0a969c8148364c0b00dc60362ab7a4a3ca1167269ca276d836797ad25",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T00:58:23Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24239,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "87720e14575a18f2e53ec35e4f19aa8814951dcb0676210e9b42a270ce783a4a",
+      "character": "TERRY",
+      "phase": "unknown",
+      "observed_at": "2026-12-01T01:00:21Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24199,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
     }
   ],
   "characters": {
@@ -18878,9 +19010,9 @@
       "last_pre_match_lp": 138212
     },
     "TERRY": {
-      "last_match_uploaded_at": "2026-12-01T00:29:11Z",
+      "last_match_uploaded_at": "2026-12-01T01:00:21Z",
       "last_pre_match_mr": 0,
-      "last_pre_match_lp": 24201
+      "last_pre_match_lp": 24199
     },
     "RYU": {
       "last_match_uploaded_at": "2026-11-16T13:09:33Z",
