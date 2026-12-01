@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-01T22:00:56Z",
+  "checked_at": "2026-12-01T22:30:43Z",
   "source": "play_character_league_infos",
   "rating_view": "latest_default",
   "result": "success",
-  "characters_available": 7,
+  "characters_available": 8,
   "characters": [
+    "A.K.I.",
     "AKUMA",
     "KEN",
     "LUKE",

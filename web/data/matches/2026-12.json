@@ -2513,7 +2513,11 @@
       "delta_basis": "unavailable_no_verified_post_match_rating",
       "fetched_at": "2026-12-01T22:00:49Z",
       "source": "buckler_battlelog",
-      "missing": []
+      "missing": [],
+      "rematch_edge": {
+        "previous": "3f9e96809e88d3199a451d6f38ca129883d16c553a38dac65c8c953f3e5b127e",
+        "same": false
+      }
     },
     {
       "key": "2fab3e8127311851ebab9a197157b19b6f3f8bf019c365064a8f9602898c734b",
@@ -2765,6 +2769,208 @@
       "rematch_edge": {
         "previous": "9dae315ce64e3e3587d3929d6e8c42c981364b731d136a8775fb3c6846d6ee75",
         "same": true
+      }
+    },
+    {
+      "key": "e2afdb837cd138c646e671ab05450d53e1331c06193d9103b1e132b6321f6971",
+      "occurred_at": "2026-12-01T22:03:02Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "AKUMA",
+      "own_side": 2,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 1393,
+      "lp_before": 138582,
+      "opponent_mr_before": 1397,
+      "opponent_lp_before": 120779,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T22:30:38Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "6477529f2072617c0c848d2038a456104d300424336f4e7a0f4383698dcf7564",
+        "same": false
+      }
+    },
+    {
+      "key": "4424b87f465666a3321e3f7a879d25f3bfd86f7a35779ab4fbe13efca491d8bf",
+      "occurred_at": "2026-12-01T22:04:16Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "AKUMA",
+      "own_side": 2,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 1385,
+      "lp_before": 138542,
+      "opponent_mr_before": 1405,
+      "opponent_lp_before": 121007,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T22:30:38Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "e2afdb837cd138c646e671ab05450d53e1331c06193d9103b1e132b6321f6971",
+        "same": true
+      }
+    },
+    {
+      "key": "ca32ce8825b630e498040c96fb7b0542ef7446c54748915d3eead8ec2288d878",
+      "occurred_at": "2026-12-01T22:07:05Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "AKUMA",
+      "own_side": 2,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 1393,
+      "lp_before": 138592,
+      "opponent_mr_before": 1397,
+      "opponent_lp_before": 120967,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T22:30:38Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "4424b87f465666a3321e3f7a879d25f3bfd86f7a35779ab4fbe13efca491d8bf",
+        "same": true
+      }
+    },
+    {
+      "key": "acab504cfb3a294f9a6cb4f9703e3f74fd37b3236a8b7a0705447bf3555b135a",
+      "occurred_at": "2026-12-01T22:17:45Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKI",
+      "opponent_character": "DHALSIM",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 0,
+      "lp_before": null,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": null,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T22:30:38Z",
+      "source": "buckler_battlelog",
+      "missing": [
+        "own_lp_before"
+      ],
+      "rematch_edge": {
+        "previous": "ca32ce8825b630e498040c96fb7b0542ef7446c54748915d3eead8ec2288d878",
+        "same": false
+      }
+    },
+    {
+      "key": "c3c4bae087e39cd5c240b7e4cb4eac2cdffb7334ab5ca0124497c6d3dfa6df26",
+      "occurred_at": "2026-12-01T22:21:38Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKI",
+      "opponent_character": "TERRY",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": null,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 19217,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T22:30:38Z",
+      "source": "buckler_battlelog",
+      "missing": [
+        "own_lp_before"
+      ],
+      "rematch_edge": {
+        "previous": "acab504cfb3a294f9a6cb4f9703e3f74fd37b3236a8b7a0705447bf3555b135a",
+        "same": false
+      }
+    },
+    {
+      "key": "4c6bc387667f76c67ed3a330b9938ff3c2fdfdf31a659081d020d6d278e14efb",
+      "occurred_at": "2026-12-01T22:24:30Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKI",
+      "opponent_character": "TERRY",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": null,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 19267,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T22:30:38Z",
+      "source": "buckler_battlelog",
+      "missing": [
+        "own_lp_before"
+      ],
+      "rematch_edge": {
+        "previous": "c3c4bae087e39cd5c240b7e4cb4eac2cdffb7334ab5ca0124497c6d3dfa6df26",
+        "same": true
+      }
+    },
+    {
+      "key": "e06bc5bcaecec4433772f8587f2da162d2afaef482429147870fb138b602e6d4",
+      "occurred_at": "2026-12-01T22:28:39Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "TERRY",
+      "opponent_character": "ALEX",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 1486,
+      "lp_before": 25002,
+      "opponent_mr_before": 1501,
+      "opponent_lp_before": 51595,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-01T22:30:38Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "4c6bc387667f76c67ed3a330b9938ff3c2fdfdf31a659081d020d6d278e14efb",
+        "same": false
       }
     }
   ]
