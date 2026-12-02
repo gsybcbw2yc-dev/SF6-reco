@@ -4391,7 +4391,11 @@
       "delta_basis": "unavailable_no_verified_post_match_rating",
       "fetched_at": "2026-12-02T01:30:37Z",
       "source": "buckler_battlelog",
-      "missing": []
+      "missing": [],
+      "rematch_edge": {
+        "previous": "a23e86414c41bc64a6d83dd0fb93a22df760332b52daa07e021b1a5521c43a9c",
+        "same": true
+      }
     },
     {
       "key": "8f3d0f53dfe3db742ce4ffebcc414910dfce0ea1cf29e4d51e8bbb11b206e3a7",
@@ -4643,6 +4647,118 @@
       "rematch_edge": {
         "previous": "ca66943fb895ba97ee4ca9b4dbcaa3c7bdce45851293d70d79262f559a3160fc",
         "same": false
+      }
+    },
+    {
+      "key": "46b5e20c472974eccc0706376cf0fb80f74868538c4eab9156bd5113b4630b78",
+      "occurred_at": "2026-12-02T01:30:57Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "MAI",
+      "own_side": 2,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 1422,
+      "lp_before": 139295,
+      "opponent_mr_before": 1380,
+      "opponent_lp_before": 53975,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-02T02:00:45Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "944358a6277b3935a0a2e0cf2ed53409a6408cd282779884d0ce36513fbdc2fb",
+        "same": true
+      }
+    },
+    {
+      "key": "63a9879a6fbde576eeadf082cfad225e1f38430e8dd4f3fdda30ba47ba794b84",
+      "occurred_at": "2026-12-02T01:33:03Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "MANON",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 1429,
+      "lp_before": 139345,
+      "opponent_mr_before": 1400,
+      "opponent_lp_before": 72392,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-02T02:00:45Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "46b5e20c472974eccc0706376cf0fb80f74868538c4eab9156bd5113b4630b78",
+        "same": false
+      }
+    },
+    {
+      "key": "89fbf44337f3f2ccf583af92b89b212cab937553b2923ed8d66865d05db960ae",
+      "occurred_at": "2026-12-02T01:36:02Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "MANON",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 1420,
+      "lp_before": 139305,
+      "opponent_mr_before": 1409,
+      "opponent_lp_before": 72642,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-02T02:00:45Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "63a9879a6fbde576eeadf082cfad225e1f38430e8dd4f3fdda30ba47ba794b84",
+        "same": true
+      }
+    },
+    {
+      "key": "be731118445d9e7f5b5e8b6d56fcd6429db02b4f46229d325da65c644021d25f",
+      "occurred_at": "2026-12-02T01:38:43Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "AKUMA",
+      "opponent_character": "MANON",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 1428,
+      "lp_before": 139355,
+      "opponent_mr_before": 1401,
+      "opponent_lp_before": 72602,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-02T02:00:45Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "89fbf44337f3f2ccf583af92b89b212cab937553b2923ed8d66865d05db960ae",
+        "same": true
       }
     }
   ]
