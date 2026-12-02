@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "stored_ranked_battlelog_pre_match",
-  "checked_at": "2026-12-02T00:01:03Z",
+  "checked_at": "2026-12-02T00:30:58Z",
   "timestamp_basis": "buckler_uploaded_at",
   "rating_basis": "pre_match_not_current_or_post_match",
   "events": [
@@ -20002,13 +20002,145 @@
       "lp": null,
       "source": "battlelog_pre_match",
       "rating_basis": "pre_match"
+    },
+    {
+      "key": "301eb2156474073b1f3cae8eb490fd7b5a51610f044a45baffa6c48f50c92cf3",
+      "character": "DEEJAY",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:01:52Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": null,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "46d6be9019209771c34ba94236718fdaeb2fd646d55df111b14f86d373215ed0",
+      "character": "DEEJAY",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:04:18Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": null,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "32b60e88e999861b131ad290ac5f7fe7b4c497c4511044767de696a519a1583a",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:07:15Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1401,
+      "lp": 138642,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "9a63bd67ba0b1eaaaefdc52270ef8ad1105f7483b016ff26bb02e02afe7f65cc",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:10:31Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1392,
+      "lp": 138602,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "82cab8a9de52d211178e58139a1cdcd493f724077fc662e7714ba31846624954",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:11:39Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1400,
+      "lp": 138652,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "136b96dea894ea6fdb5c21882d91fea37024a6845e4101d420e410149398a715",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:13:36Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1391,
+      "lp": 138612,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "e1b4fde62c44ea5f9ad4932d49cfae17f3dda1ac4d54bf4f52676c47405b6ba8",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:16:11Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1399,
+      "lp": 138662,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "0be797d7b3984cadfa62ea02ff679d83d5534000bb1e4ff16e071d16d54e6b45",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:18:50Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1391,
+      "lp": 138622,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "620808eb7136bcb4fbbcda9f0dee5b4d68b6fdfffb7648ff3e0d9a64d76ccfbc",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:21:56Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1383,
+      "lp": 138582,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "6806a8d89c598b56b590f9a44856befb844a57519771405464c8364c85b93c90",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:24:12Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1390,
+      "lp": 138632,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "4ac75ea307175f4866aab44abfbdd7b1b052f5011381186604eb3051e4c8f6ad",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:25:55Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1399,
+      "lp": 138682,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "3d5da42ed1c8a2f02a1d98154731a329a73f3ff40ef6491b3510c5a8732597eb",
+      "character": "AKUMA",
+      "phase": "unknown",
+      "observed_at": "2026-12-02T00:29:27Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 1407,
+      "lp": 138732,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
     }
   ],
   "characters": {
     "AKUMA": {
-      "last_match_uploaded_at": "2026-12-01T22:07:05Z",
-      "last_pre_match_mr": 1393,
-      "last_pre_match_lp": 138592
+      "last_match_uploaded_at": "2026-12-02T00:29:27Z",
+      "last_pre_match_mr": 1407,
+      "last_pre_match_lp": 138732
     },
     "TERRY": {
       "last_match_uploaded_at": "2026-12-01T22:41:43Z",
@@ -20056,7 +20188,7 @@
       "last_pre_match_lp": 18930
     },
     "DEEJAY": {
-      "last_match_uploaded_at": "2026-12-01T23:59:18Z",
+      "last_match_uploaded_at": "2026-12-02T00:04:18Z",
       "last_pre_match_mr": 0,
       "last_pre_match_lp": null
     }
