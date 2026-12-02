@@ -20823,6 +20823,21 @@
         "AKUMA"
       ],
       "error": null
+    },
+    {
+      "started_at": "2026-12-02T02:30:38Z",
+      "finished_at": "2026-12-02T02:30:43Z",
+      "trigger": "external_dispatch",
+      "external_trigger_at": "2026-12-02T02:29:06Z",
+      "scheduled_for_estimate": null,
+      "estimated_delay_seconds": null,
+      "run_id": "46795564753",
+      "attempt": "1",
+      "result": "success",
+      "character_count": 10,
+      "observations_added": 10,
+      "changed_characters": [],
+      "error": null
     }
   ]
 }
