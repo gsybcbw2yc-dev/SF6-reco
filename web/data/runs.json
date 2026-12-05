@@ -23783,6 +23783,23 @@
       "observations_added": 0,
       "changed_characters": [],
       "error": null
+    },
+    {
+      "started_at": "2026-12-05T20:00:50Z",
+      "finished_at": "2026-12-05T20:00:58Z",
+      "trigger": "external_dispatch",
+      "external_trigger_at": "2026-12-05T19:59:06Z",
+      "scheduled_for_estimate": null,
+      "estimated_delay_seconds": null,
+      "run_id": "47562840692",
+      "attempt": "1",
+      "result": "success",
+      "character_count": 12,
+      "observations_added": 12,
+      "changed_characters": [
+        "CAMMY"
+      ],
+      "error": null
     }
   ]
 }
