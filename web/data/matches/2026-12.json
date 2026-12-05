@@ -15471,7 +15471,11 @@
       "delta_basis": "unavailable_no_verified_post_match_rating",
       "fetched_at": "2026-12-05T22:00:44Z",
       "source": "buckler_battlelog",
-      "missing": []
+      "missing": [],
+      "rematch_edge": {
+        "previous": "e617ed4c1632427528dc1601f96fdb3db9694b0d06fba0711e09fb21dff191b5",
+        "same": false
+      }
     },
     {
       "key": "6cfc507552c3dded1ab9a6b22efa6e7ab83635708bc66aed712aedde4fdd76d3",
@@ -15723,6 +15727,90 @@
       "rematch_edge": {
         "previous": "b087258d83055d61b2f5588abdd2f6c3f9fa571baea26b9ccda0a3c504bbcde5",
         "same": true
+      }
+    },
+    {
+      "key": "f2c7ab65c93357b32d6cd80b3b27763c1456b451db4ca238abe1521c6355c333",
+      "occurred_at": "2026-12-05T22:02:34Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "RYU",
+      "opponent_character": "JAMIE",
+      "own_side": 2,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": 16135,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 15831,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-05T22:30:37Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "ac5abf72b4bc02afc5f7500d98a995370c62306f76a515f4ef47f7750eca45aa",
+        "same": false
+      }
+    },
+    {
+      "key": "1a040e476b68aac7587ef710548c84de406563165895842bdccefeb4bfae1a89",
+      "occurred_at": "2026-12-05T22:04:51Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "RYU",
+      "opponent_character": "JAMIE",
+      "own_side": 2,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": 16200,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 15791,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-05T22:30:37Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "f2c7ab65c93357b32d6cd80b3b27763c1456b451db4ca238abe1521c6355c333",
+        "same": true
+      }
+    },
+    {
+      "key": "70ff464336230871cea1eb58ad82d426ed5111bacbfa3364d63d1bd17dd7460d",
+      "occurred_at": "2026-12-05T22:07:20Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "RYU",
+      "opponent_character": "KEN",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": 16265,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 16233,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-05T22:30:37Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "1a040e476b68aac7587ef710548c84de406563165895842bdccefeb4bfae1a89",
+        "same": false
       }
     }
   ]
