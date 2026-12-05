@@ -13,17 +13,17 @@
     {
       "month": "2026-12",
       "path": "2026-12.json",
-      "count": 540,
-      "sha256": "951c593ad19e342a777d8269ca9f94b76e048628d1737cab437068e7ac15ae3b",
-      "bytes": 492437,
+      "count": 550,
+      "sha256": "937b026ac0004de45e1160e6d97212ebe7e84d988117000a91d6960f65e80e9d",
+      "bytes": 501641,
       "first_at": "2026-12-01T00:02:39Z",
-      "last_at": "2026-12-05T19:57:54Z"
+      "last_at": "2026-12-05T20:21:23Z"
     }
   ],
-  "count": 2541,
+  "count": 2551,
   "source_window_scanned": true,
   "coverage_note": "Only the exposed recent source window is available; gaps and older uncollected matches cannot be reconstructed.",
-  "last_success": "2026-12-05T20:00:56Z",
+  "last_success": "2026-12-05T20:30:42Z",
   "time_basis": "buckler_uploaded_at",
   "archive_scope": "only_matches_actually_fetched",
   "rematch_edges_scanned": true
