@@ -23735,6 +23735,21 @@
         "TERRY"
       ],
       "error": null
+    },
+    {
+      "started_at": "2026-12-05T19:00:44Z",
+      "finished_at": "2026-12-05T19:00:53Z",
+      "trigger": "external_dispatch",
+      "external_trigger_at": "2026-12-05T18:59:06Z",
+      "scheduled_for_estimate": null,
+      "estimated_delay_seconds": null,
+      "run_id": "47557037817",
+      "attempt": "1",
+      "result": "success",
+      "character_count": 12,
+      "observations_added": 12,
+      "changed_characters": [],
+      "error": null
     }
   ]
 }

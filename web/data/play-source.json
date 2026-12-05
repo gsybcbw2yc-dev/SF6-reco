@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T18:30:46Z",
+  "checked_at": "2026-12-05T19:00:53Z",
   "source": "play_character_league_infos",
   "rating_view": "latest_default",
   "result": "success",
-  "characters_available": 10,
+  "characters_available": 11,
   "characters": [
     "A.K.I.",
     "AKUMA",
+    "C._VIPER",
     "JAMIE",
     "JP",
     "KEN",
