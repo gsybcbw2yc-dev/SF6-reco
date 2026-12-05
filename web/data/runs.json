@@ -23884,6 +23884,21 @@
         "RYU"
       ],
       "error": null
+    },
+    {
+      "started_at": "2026-12-05T23:00:43Z",
+      "finished_at": "2026-12-05T23:00:46Z",
+      "trigger": "external_dispatch",
+      "external_trigger_at": "2026-12-05T22:59:06Z",
+      "scheduled_for_estimate": null,
+      "estimated_delay_seconds": null,
+      "run_id": "47580032058",
+      "attempt": "1",
+      "result": "success",
+      "character_count": 12,
+      "observations_added": 12,
+      "changed_characters": [],
+      "error": null
     }
   ]
 }
