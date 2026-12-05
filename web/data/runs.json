@@ -23683,6 +23683,24 @@
       "observations_added": 0,
       "changed_characters": [],
       "error": null
+    },
+    {
+      "started_at": "2026-12-05T17:30:39Z",
+      "finished_at": "2026-12-05T17:30:49Z",
+      "trigger": "external_dispatch",
+      "external_trigger_at": "2026-12-05T17:29:06Z",
+      "scheduled_for_estimate": null,
+      "estimated_delay_seconds": null,
+      "run_id": "47548229718",
+      "attempt": "1",
+      "result": "success",
+      "character_count": 10,
+      "observations_added": 10,
+      "changed_characters": [
+        "TERRY",
+        "AKUMA"
+      ],
+      "error": null
     }
   ]
 }
