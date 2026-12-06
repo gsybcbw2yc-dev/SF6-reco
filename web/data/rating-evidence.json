@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "stored_ranked_battlelog_pre_match",
-  "checked_at": "2026-12-06T14:30:49Z",
+  "checked_at": "2026-12-06T15:00:59Z",
   "timestamp_basis": "buckler_uploaded_at",
   "rating_basis": "pre_match_not_current_or_post_match",
   "events": [
@@ -25216,6 +25216,94 @@
       "lp": 22343,
       "source": "battlelog_pre_match",
       "rating_basis": "pre_match"
+    },
+    {
+      "key": "3891a11c9f90b5e837b1bdf0bdaada3f20b14ba0a759c55481f8bfe8287f7095",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:42:51Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 22398,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "b36f5078bdf1b045b13667ba42a4f529bc282402d0be9d0e4b848ca2c53c2a0f",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:45:40Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 22456,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "56d0a5f8f8673c979626345919574d8a68ed8a7d4257619753bebc1ba62b3f89",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:48:11Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 23513,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "4c30baa2d5689b91a55a72bff1542659e6a2e7141181557ed1e0193af1e0922f",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:50:11Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24568,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "3d3f3f16c2f73cc6ff516f3ace7a84289cf57f3d8a817931023a583fc0c15633",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:51:21Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24528,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "86e539dc5eb79666a363ca0b0e90f4999c64f57b2645f5ce67fd3e5c02f7c88b",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:53:55Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24583,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "cf3dd2a90094ae3b179af4451dd25f6d2a0adf3cf1bffb0ce738102e0a35a6eb",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:55:10Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24638,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "8acfe28f108d03cf3788e945c6cf03279869da33e6e984b800666ab4d4acc740",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T14:59:06Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 24693,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
     }
   ],
   "characters": {
@@ -25230,9 +25318,9 @@
       "last_pre_match_lp": 28559
     },
     "RYU": {
-      "last_match_uploaded_at": "2026-12-06T14:30:11Z",
+      "last_match_uploaded_at": "2026-12-06T14:59:06Z",
       "last_pre_match_mr": 0,
-      "last_pre_match_lp": 22343
+      "last_pre_match_lp": 24693
     },
     "KEN": {
       "last_match_uploaded_at": "2026-12-05T19:17:33Z",
