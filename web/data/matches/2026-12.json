@@ -18075,7 +18075,11 @@
       "delta_basis": "unavailable_no_verified_post_match_rating",
       "fetched_at": "2026-12-06T07:00:46Z",
       "source": "buckler_battlelog",
-      "missing": []
+      "missing": [],
+      "rematch_edge": {
+        "previous": "a1514a89c8dcf1b22514472ae0fdaf83da2970d13d65b5bda2c7ecffbaac1c43",
+        "same": false
+      }
     },
     {
       "key": "04b8f19708021632519a6925d1c7f478d8a6c888a9f50eb5430ddbfce4611d97",
@@ -18326,6 +18330,118 @@
       "missing": [],
       "rematch_edge": {
         "previous": "59ef42d254ef2f420cf090986db0ac8f7ddefce701b0946da3590f483a7a6ee3",
+        "same": true
+      }
+    },
+    {
+      "key": "b06a7d70fa54088b7eb97434ab785abb60686992bbb9f90824bcff950c4ebea6",
+      "occurred_at": "2026-12-06T13:51:15Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "RYU",
+      "opponent_character": "AKI",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 0,
+      "lp_before": 21924,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 23620,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-06T14:00:42Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "640ae08137ae84916152e50872dcf4ee5031c6e9e72c79827ccd190b08e0b8f5",
+        "same": false
+      }
+    },
+    {
+      "key": "97463885ded7fda1532f985eb8def6cdccff720cdfd2c2a028fec1fc59c45977",
+      "occurred_at": "2026-12-06T13:53:26Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "RYU",
+      "opponent_character": "AKI",
+      "own_side": 1,
+      "outcome": "loss",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "classic",
+      "mr_before": 0,
+      "lp_before": 21884,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 23670,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-06T14:00:42Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "b06a7d70fa54088b7eb97434ab785abb60686992bbb9f90824bcff950c4ebea6",
+        "same": true
+      }
+    },
+    {
+      "key": "83d12167940d9fd9e3190a0bf9a659d5e24bd084dfa3b777087c0dff00c01c56",
+      "occurred_at": "2026-12-06T13:56:29Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "RYU",
+      "opponent_character": "LUKE",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": 21844,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 20990,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-06T14:00:42Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "97463885ded7fda1532f985eb8def6cdccff720cdfd2c2a028fec1fc59c45977",
+        "same": false
+      }
+    },
+    {
+      "key": "62698aabea066e456e5fe2c63658f8365f2260c8eb73d86a3bc6128c36bf9aa7",
+      "occurred_at": "2026-12-06T13:58:28Z",
+      "time_basis": "buckler_uploaded_at",
+      "character": "RYU",
+      "opponent_character": "LUKE",
+      "own_side": 1,
+      "outcome": "win",
+      "outcome_basis": "paired_round_results",
+      "mode": "ranked",
+      "own_control": "classic",
+      "opponent_control": "modern",
+      "mr_before": 0,
+      "lp_before": 21899,
+      "opponent_mr_before": 0,
+      "opponent_lp_before": 20950,
+      "phase": "unknown",
+      "mr_delta": null,
+      "lp_delta": null,
+      "delta_basis": "unavailable_no_verified_post_match_rating",
+      "fetched_at": "2026-12-06T14:00:42Z",
+      "source": "buckler_battlelog",
+      "missing": [],
+      "rematch_edge": {
+        "previous": "83d12167940d9fd9e3190a0bf9a659d5e24bd084dfa3b777087c0dff00c01c56",
         "same": true
       }
     }
