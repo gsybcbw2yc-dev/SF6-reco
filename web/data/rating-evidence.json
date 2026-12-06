@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "stored_ranked_battlelog_pre_match",
-  "checked_at": "2026-12-06T06:00:49Z",
+  "checked_at": "2026-12-06T06:30:45Z",
   "timestamp_basis": "buckler_uploaded_at",
   "rating_basis": "pre_match_not_current_or_post_match",
   "events": [
@@ -24809,6 +24809,116 @@
       "lp": 21470,
       "source": "battlelog_pre_match",
       "rating_basis": "pre_match"
+    },
+    {
+      "key": "ae3b292f26bfeba1eec4cd5152be6101dfe85b20126ae52935cbdd644480c7cc",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:03:21Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21539,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "3b9cc11cf43c76173d03020cda680ca4c5b3b64057456225dc909f530ac163bb",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:05:42Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21609,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "9d092ac34d643db11fa1cd32ee3aedaedb974b6b2793eb00f46440f007dd62fe",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:08:57Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21569,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "d4fb6012859877a613041ccfd309a6133009982b810bb283ba22ee4f51aab910",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:11:36Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21529,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "f556001fdcfca8894dcebb526f4d94fe9204d538d1e253420703e712f8d5e26a",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:13:54Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21489,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "88c9e3687c4aadc8fdefa8b022dd34a921e3be0857acbcb71edb92e0ffe6733a",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:16:26Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21555,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "f841ad09f6e6d711000e9adca1f31414f91f82b53337379c428070b74d6a530b",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:20:58Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21515,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "6de271b38b7d6b12e954a83c5c92bc396e2beffb83a1b7f7dac5b488b39d5658",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:23:12Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21475,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "33b87c3c8d8162d97c5a5e38f99267f8967cdf3ad8b4e9a8ea17cfcc9b64f35a",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:24:53Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21535,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
+    },
+    {
+      "key": "a1514a89c8dcf1b22514472ae0fdaf83da2970d13d65b5bda2c7ecffbaac1c43",
+      "character": "RYU",
+      "phase": "unknown",
+      "observed_at": "2026-12-06T06:27:29Z",
+      "time_basis": "buckler_uploaded_at",
+      "mr": 0,
+      "lp": 21594,
+      "source": "battlelog_pre_match",
+      "rating_basis": "pre_match"
     }
   ],
   "characters": {
@@ -24823,9 +24933,9 @@
       "last_pre_match_lp": 28559
     },
     "RYU": {
-      "last_match_uploaded_at": "2026-12-06T06:00:29Z",
+      "last_match_uploaded_at": "2026-12-06T06:27:29Z",
       "last_pre_match_mr": 0,
-      "last_pre_match_lp": 21470
+      "last_pre_match_lp": 21594
     },
     "KEN": {
       "last_match_uploaded_at": "2026-12-05T19:17:33Z",
