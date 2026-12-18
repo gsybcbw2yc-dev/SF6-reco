@@ -1,14 +1,10 @@
 {
   "last_success": "2026-12-07T08:30:40Z",
   "last_error": {
-    "at": "2026-12-18T00:34:58Z",
-    "message": "HTTP 403 (cloudfront)"
+    "at": "2026-12-18T00:59:30Z",
+    "message": "HTTP 502 (cloudfront)"
   },
   "errors": [
-    {
-      "at": "2026-12-13T20:21:50Z",
-      "message": "HTTP 403 (cloudfront)"
-    },
     {
       "at": "2026-12-14T07:46:31Z",
       "message": "HTTP 403 (cloudfront)"
@@ -84,6 +80,10 @@
     {
       "at": "2026-12-18T00:34:58Z",
       "message": "HTTP 403 (cloudfront)"
+    },
+    {
+      "at": "2026-12-18T00:59:30Z",
+      "message": "HTTP 502 (cloudfront)"
     }
   ],
   "latest": [
@@ -196,7 +196,7 @@
       "rating_view": "latest_default"
     }
   ],
-  "last_attempt": "2026-12-18T00:34:57Z",
+  "last_attempt": "2026-12-18T00:59:26Z",
   "phase_diagnostic": {
     "candidate_paths": [],
     "reason": null
