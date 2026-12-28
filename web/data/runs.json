@@ -27544,6 +27544,21 @@
       "observations_added": 0,
       "changed_characters": [],
       "error": "HTTP 403 (cloudfront)"
+    },
+    {
+      "started_at": "2026-12-28T22:58:52Z",
+      "finished_at": "2026-12-28T22:58:53Z",
+      "trigger": "schedule",
+      "external_trigger_at": null,
+      "scheduled_for_estimate": "2026-12-28T22:41:00Z",
+      "estimated_delay_seconds": 1072,
+      "run_id": "52403907005",
+      "attempt": "1",
+      "result": "failure",
+      "character_count": 0,
+      "observations_added": 0,
+      "changed_characters": [],
+      "error": "HTTP 403 (cloudfront)"
     }
   ]
 }
